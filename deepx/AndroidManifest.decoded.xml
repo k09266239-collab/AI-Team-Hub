@@ -1,0 +1,308 @@
+<manifest android:versionCode="70" android:versionName="4.6.3" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" package="ai.skydive.agent" platformBuildVersionCode="36" platformBuildVersionName="16">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36">
+  </uses-sdk>
+  <uses-feature android:name="android.hardware.telephony" android:required="false">
+  </uses-feature>
+  <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW">
+  </uses-permission>
+  <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS">
+  </uses-permission>
+  <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE">
+  </uses-permission>
+  <uses-permission android:name="android.permission.READ_MEDIA_VIDEO">
+  </uses-permission>
+  <uses-permission android:name="android.permission.READ_MEDIA_IMAGES">
+  </uses-permission>
+  <uses-permission android:name="android.permission.READ_MEDIA_AUDIO">
+  </uses-permission>
+  <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED">
+  </uses-permission>
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32">
+  </uses-permission>
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29">
+  </uses-permission>
+  <uses-permission android:name="android.permission.READ_CONTACTS">
+  </uses-permission>
+  <uses-permission android:name="android.permission.CALL_PHONE">
+  </uses-permission>
+  <uses-permission android:name="android.permission.SEND_SMS">
+  </uses-permission>
+  <uses-permission android:name="android.permission.WRITE_SETTINGS">
+  </uses-permission>
+  <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY">
+  </uses-permission>
+  <queries>
+    <intent>
+      <action android:name="android.intent.action.CALL">
+      </action>
+      <data android:scheme="tel">
+      </data>
+    </intent>
+    <package android:name="com.facebook.katana">
+    </package>
+    <package android:name="com.facebook.lite">
+    </package>
+    <package android:name="com.facebook.orca">
+    </package>
+    <package android:name="com.facebook.mlite">
+    </package>
+    <package android:name="com.twitter.android">
+    </package>
+    <package android:name="com.instagram.android">
+    </package>
+    <package android:name="com.instagram.lite">
+    </package>
+    <package android:name="com.zhiliaoapp.musically">
+    </package>
+    <package android:name="com.ss.android.ugc.trill">
+    </package>
+    <package android:name="com.openai.chatgpt">
+    </package>
+    <package android:name="org.telegram.messenger">
+    </package>
+    <package android:name="org.telegram.messenger.web">
+    </package>
+    <package android:name="com.whatsapp">
+    </package>
+    <package android:name="com.whatsapp.w4b">
+    </package>
+    <package android:name="com.google.android.gm">
+    </package>
+    <package android:name="com.sec.android.app.music">
+    </package>
+    <package android:name="com.miui.player">
+    </package>
+    <package android:name="com.android.camera">
+    </package>
+    <package android:name="com.google.android.GoogleCamera">
+    </package>
+    <package android:name="ai.antigem">
+    </package>
+    <package android:name="ai.antidev">
+    </package>
+    <package android:name="ai.antialp">
+    </package>
+    <package android:name="com.android.chrome">
+    </package>
+    <package android:name="com.google.android.youtube">
+    </package>
+    <package android:name="com.spotify.music">
+    </package>
+    <package android:name="com.google.android.apps.youtube.music">
+    </package>
+    <intent>
+      <action android:name="android.intent.action.MAIN">
+      </action>
+      <category android:name="android.intent.category.LAUNCHER">
+      </category>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SEND">
+      </action>
+      <data android:mimeType="*/*">
+      </data>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW">
+      </action>
+      <data android:scheme="https">
+      </data>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW">
+      </action>
+      <data android:scheme="vnd.youtube">
+      </data>
+    </intent>
+    <intent>
+      <action android:name="android.media.action.STILL_IMAGE_CAMERA">
+      </action>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.DIAL">
+      </action>
+      <data android:scheme="tel">
+      </data>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SENDTO">
+      </action>
+      <data android:scheme="smsto">
+      </data>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SENDTO">
+      </action>
+      <data android:scheme="mailto">
+      </data>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SET_ALARM">
+      </action>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.SET_TIMER">
+      </action>
+    </intent>
+    <intent>
+      <action android:name="android.media.action.MEDIA_PLAY_FROM_SEARCH">
+      </action>
+    </intent>
+    <intent>
+      <action android:name="android.speech.RecognitionService">
+      </action>
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.TTS_SERVICE">
+      </action>
+    </intent>
+  </queries>
+  <uses-feature android:name="android.hardware.camera.flash" android:required="false">
+  </uses-feature>
+  <uses-permission android:name="android.permission.INTERNET">
+  </uses-permission>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE">
+  </uses-permission>
+  <uses-permission android:name="android.permission.RECORD_AUDIO">
+  </uses-permission>
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS">
+  </uses-permission>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS">
+  </uses-permission>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE">
+  </uses-permission>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE">
+  </uses-permission>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE">
+  </uses-permission>
+  <uses-permission android:name="android.permission.WAKE_LOCK">
+  </uses-permission>
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED">
+  </uses-permission>
+  <uses-permission android:name="com.android.alarm.permission.SET_ALARM">
+  </uses-permission>
+  <uses-permission android:name="android.permission.SET_WALLPAPER">
+  </uses-permission>
+  <permission android:name="ai.skydive.agent.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="0x2">
+  </permission>
+  <uses-permission android:name="ai.skydive.agent.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION">
+  </uses-permission>
+  <application android:theme="@0x7f10010f" android:label="@0x7f0f001e" android:icon="@0x7f0d0000" android:name="ai.skydive.agent.SkydiveApplication" android:allowBackup="false" android:largeHeap="true" android:supportsRtl="true" android:extractNativeLibs="false" android:fullBackupContent="@0x7f120000" android:usesCleartextTraffic="false" android:networkSecurityConfig="@0x7f120002" android:roundIcon="@0x7f0d0001" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@0x7f120001">
+    <activity android:name="ai.skydive.agent.MainActivity" android:exported="true" android:launchMode="2" android:configChanges="0xd80" android:windowSoftInputMode="0x10" android:supportsPictureInPicture="false">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN">
+        </action>
+        <category android:name="android.intent.category.LAUNCHER">
+        </category>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.SEND">
+        </action>
+        <category android:name="android.intent.category.DEFAULT">
+        </category>
+        <data android:mimeType="text/plain">
+        </data>
+        <data android:mimeType="image/*">
+        </data>
+      </intent-filter>
+    </activity>
+    <service android:name="ai.skydive.agent.overlay.OverlayService" android:enabled="true" android:exported="false" android:foregroundServiceType="0x40000000">
+      <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Visual guidance ink highlights, floating quick tools, and always-accessible 1-tap manual takeover Stop button">
+      </property>
+    </service>
+    <service android:label="@0x7f0f001c" android:name="ai.skydive.agent.accessibility.SkydiveAccessibilityService" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" android:exported="false">
+      <intent-filter>
+        <action android:name="android.accessibilityservice.AccessibilityService">
+        </action>
+      </intent-filter>
+      <meta-data android:name="android.accessibilityservice" android:resource="@0x7f120003">
+      </meta-data>
+    </service>
+    <service android:label="@0x7f0f007a" android:name="ai.skydive.agent.service.SkydiveNotificationService" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" android:exported="false">
+      <intent-filter>
+        <action android:name="android.service.notification.NotificationListenerService">
+        </action>
+      </intent-filter>
+    </service>
+    <uses-native-library android:name="libOpenCL.so" android:required="false">
+    </uses-native-library>
+    <uses-native-library android:name="libOpenCL-car.so" android:required="false">
+    </uses-native-library>
+    <uses-native-library android:name="libOpenCL-pixel.so" android:required="false">
+    </uses-native-library>
+    <uses-native-library android:name="libvndksupport.so" android:required="false">
+    </uses-native-library>
+    <meta-data android:name="com.google.mlkit.vision.DEPENDENCIES" android:value="ocr,ocr_devanagari,subject_segment">
+    </meta-data>
+    <service android:name="ai.skydive.agent.service.McpService" android:enabled="true" android:exported="false" android:foregroundServiceType="0x40000080">
+      <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Local loopback MCP Streamable HTTP bridge and persistent Deepx voice assistant session">
+      </property>
+    </service>
+    <service android:label="@0x7f0f001e" android:icon="@0x7f07007d" android:name="ai.skydive.agent.service.DeepDiveQuickTileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE" android:exported="true">
+      <intent-filter>
+        <action android:name="android.service.quicksettings.action.QS_TILE">
+        </action>
+      </intent-filter>
+    </service>
+    <receiver android:name="ai.skydive.agent.service.CallActionReceiver" android:exported="false">
+    </receiver>
+    <receiver android:name="ai.skydive.agent.service.BootReceiver" android:enabled="true" android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED">
+        </action>
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED">
+        </action>
+      </intent-filter>
+    </receiver>
+    <service android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService" android:exported="false" android:directBootAware="true">
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.segmentation.subject.internal.SubjectSegmentationRegistrar" android:value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar" android:value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" android:value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+      <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" android:value="com.google.firebase.components.ComponentRegistrar">
+      </meta-data>
+    </service>
+    <provider android:name="com.google.mlkit.common.internal.MlKitInitProvider" android:exported="false" android:authorities="ai.skydive.agent.mlkitinitprovider" android:initOrder="99">
+    </provider>
+    <activity android:theme="@0x01030010" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:exported="false">
+    </activity>
+    <meta-data android:name="com.google.android.gms.version" android:value="@0x7f0a0004">
+    </meta-data>
+    <provider android:name="androidx.startup.InitializationProvider" android:exported="false" android:authorities="ai.skydive.agent.androidx-startup">
+      <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup">
+      </meta-data>
+      <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup">
+      </meta-data>
+      <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup">
+      </meta-data>
+    </provider>
+    <service android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery" android:exported="false">
+      <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct">
+      </meta-data>
+    </service>
+    <service android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="false">
+    </service>
+    <receiver android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver" android:exported="false">
+    </receiver>
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP" android:enabled="true" android:exported="true" android:directBootAware="false">
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE">
+        </action>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SKIP_FILE">
+        </action>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.SAVE_PROFILE">
+        </action>
+      </intent-filter>
+      <intent-filter>
+        <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION">
+        </action>
+      </intent-filter>
+    </receiver>
+  </application>
+</manifest>
